@@ -6,7 +6,6 @@ This project analyzes e-commerce customer browsing behavior to understand purcha
 The analysis uses Python, SQL, and Power BI to explore customer sessions, visitor types, product browsing behavior, and purchase patterns.
 
 ## Dashboard Preview
-
 ![E-commerce Conversion Rate Dashboard](ecommerce_conversion_dashboard.png)
 
 ## Project Objectives
